@@ -1,37 +1,33 @@
 {
   "version": 1,
   "login": "metevkaa",
-  "seed": "#843E2E",
-  "seedFromAvatar": true,
+  "seed": "#FF5CA8",
+  "seedFromAvatar": false,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
     "hero",
+    "socials",
     "stack",
     "about",
-    "socials",
-    "projects",
     "stats",
     "streak",
-    "wave",
-    "buttons"
+    "projects",
+    "buttons",
+    "wave"
   ],
   "hidden": [],
   "hero": {
-    "greeting": "Привет, я",
+    "greeting": "я",
     "name": "",
-    "subtitle": "Делаю интерфейсы и небольшие полезные утилиты.",
+    "subtitle": "гений фембой вайбкодер ",
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
       {
-        "icon": "location_on",
-        "label": "Земля"
-      },
-      {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "javascript"
       }
     ]
   },
@@ -40,52 +36,27 @@
     "items": [
       {
         "icon": "person",
-        "label": "Разработчик и дизайнер"
-      },
-      {
-        "icon": "code",
-        "label": "В основном фронтенд"
+        "label": "Разработчик и дизайнер (вайбкодер("
       },
       {
         "icon": "palette",
-        "label": "Люблю Material Design"
+        "label": "Люблю Material slop"
       }
     ]
   },
   "stack": {
-    "title": "Стек",
+    "title": "нет",
     "groups": [
       {
-        "title": "Main",
+        "title": "да",
         "items": [
           {
-            "icon": "brand:typescript",
-            "label": "TypeScript"
+            "icon": "brand:javascript",
+            "label": "javaScript"
           },
           {
             "icon": "brand:react",
             "label": "React"
-          },
-          {
-            "icon": "brand:python",
-            "label": "Python"
-          }
-        ]
-      },
-      {
-        "title": "Tools",
-        "items": [
-          {
-            "icon": "brand:git",
-            "label": "Git"
-          },
-          {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
-            "icon": "brand:githubactions",
-            "label": "GitHub Actions"
           }
         ]
       }
@@ -119,15 +90,7 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
+        "url": "https://t.me/metevko"
       }
     ],
     "variant": "chip",
@@ -135,19 +98,6 @@
     "card": true
   },
   "buttons": {
-    "items": [
-      {
-        "icon": "language",
-        "label": "Мой сайт",
-        "url": "https://example.com",
-        "style": "filled"
-      },
-      {
-        "icon": "book_2",
-        "label": "Все репозитории",
-        "url": "",
-        "style": "tonal"
-      }
-    ]
+    "items": []
   }
 }
