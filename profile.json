@@ -36,7 +36,7 @@
     "items": [
       {
         "icon": "person",
-        "label": "Разработчик и дизайнер (вайбкодер("
+        "label": "Разработчик и дизайнер (вайбкодер)"
       },
       {
         "icon": "palette",
@@ -45,18 +45,18 @@
     ]
   },
   "stack": {
-    "title": "нет",
+    "title": "кто погрыз кирпичи",
     "groups": [
       {
-        "title": "да",
+        "title": "яжыке",
         "items": [
           {
             "icon": "brand:javascript",
-            "label": "javaScript"
+            "label": "javascript "
           },
           {
             "icon": "brand:react",
-            "label": "React"
+            "label": "react"
           }
         ]
       }
